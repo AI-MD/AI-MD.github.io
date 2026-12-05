@@ -196,6 +196,10 @@ h2{font-size:16px;font-weight:800;margin:0 0 14px}
 .calsub{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-4px 0 14px}
 .cbtn{font-size:13px;font-weight:800;color:#fff;background:#ff5a5f;border-radius:99px;padding:7px 13px;text-decoration:none}
 .cbtn.g{background:#0f1726;border:1px solid #2a3346;color:#c3c9d6}.calsub small{font-size:12px;color:#9aa3b5}
+.inst{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:8px;background:#1b2234;border:1px solid #ff5a5f;border-radius:14px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.5);max-width:520px;margin:0 auto}
+.inst[hidden]{display:none}.inst span{flex:1;font-size:13.5px;font-weight:700}
+.inst button{border:0;border-radius:99px;padding:7px 14px;font-weight:800;font-size:13px;background:#ff5a5f;color:#fff;cursor:pointer}
+.inst #instx{background:transparent;color:#9aa3b5;padding:6px 8px}
 </style></head><body><div class="wrap">
 <div class="top"><div><h1>🏃 러닝 성장 리포트</h1><div class="sub">COROS · 161회 · 누적 822km</div></div>
 <div class="d">2026-12-05<br><span style="color:#5a6276;font-weight:600">매일 자동 갱신</span></div></div>
@@ -278,5 +282,15 @@ h2{font-size:16px;font-weight:800;margin:0 0 14px}
 
 <div class="coach"><h2>💡 오늘의 코칭</h2><ul><li>VO₂max가 04/04부터 9 올랐어요. 꾸준함이 만든 성장입니다. 💪</li></ul></div>
 
-<div class="foot">COROS 데이터 기반 · 매일 자동 갱신 · 갱신 2026-12-05 23:32 KST</div>
-</div></body></html>
+<div class="foot">COROS 데이터 기반 · 매일 자동 갱신 · 갱신 2026-12-05 23:34 KST</div>
+</div><div id="inst" class="inst" hidden><span id="instt">📱 홈 화면에 앱으로 설치하기</span><button id="instb">설치</button><button id="instx" aria-label="닫기">✕</button></div>
+<script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+(function(){var sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(sa||localStorage.getItem('instx'))return;
+var bx=document.getElementById('inst'),bt=document.getElementById('instb'),tx=document.getElementById('instt'),dp=null;
+document.getElementById('instx').onclick=function(){bx.hidden=true;localStorage.setItem('instx','1')};
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;bx.hidden=false});
+bt.onclick=function(){if(dp){dp.prompt();dp.userChoice.then(function(){bx.hidden=true})}};
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)){tx.textContent='📱 Safari 하단 공유 버튼 → "홈 화면에 추가"로 앱 설치';bt.hidden=true;bx.hidden=false}
+addEventListener('appinstalled',function(){bx.hidden=true});})();
+</script></body></html>
