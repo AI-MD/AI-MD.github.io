@@ -175,6 +175,16 @@ h2{font-size:16px;font-weight:800;margin:0 0 14px}
 .rule{display:flex;gap:10px;background:#0f1726;border-radius:12px;padding:12px 13px}
 .rule>span{font-size:20px;line-height:1.2}.rule b{display:block;font-size:14px}.rule small{display:block;font-size:12.5px;color:#b3bac8;line-height:1.5;margin-top:2px}
 @media(max-width:480px){.pil,.rules{grid-template-columns:1fr}}
+.pb3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.pb3 div{background:#0f1726;border-radius:12px;padding:10px 12px;border-top:3px solid}
+.pb3 .ok{border-color:#34d399}.pb3 .mid{border-color:#fbbf24}.pb3 .no{border-color:#f87171}
+.pb3 b{display:block;font-size:13.5px}.pb3 small{font-size:12px;color:#a3abbd;line-height:1.4;display:block;margin-top:2px}
+.pws{display:flex;flex-direction:column;gap:8px}
+.pw{display:flex;gap:12px;background:#0f1726;border-radius:12px;padding:11px 13px}
+.pwd{flex:0 0 auto;font-size:12px;font-weight:800;color:#60a5fa;min-width:84px;font-variant-numeric:tabular-nums}
+.pw b{display:block;font-size:14.5px}.pw b em{font-style:normal;font-size:12px;color:#ff8a8d;margin-left:4px}
+.pw small{display:block;font-size:13px;color:#b3bac8;line-height:1.5;margin-top:2px}
+@media(max-width:480px){.pb3{grid-template-columns:1fr}.pw{flex-direction:column;gap:4px}}
 </style></head><body><div class="wrap">
 <div class="top"><div><h1>🏃 러닝 성장 리포트</h1><div class="sub">COROS · 161회 · 누적 822km</div></div>
 <div class="d">2026-12-05<br><span style="color:#5a6276;font-weight:600">매일 자동 갱신</span></div></div>
@@ -212,7 +222,12 @@ h2{font-size:16px;font-weight:800;margin:0 0 14px}
 
 <div class="card"><h2>🛡 부상 없이 꾸준히 — 6가지 규칙</h2><div class="rules"><div class="rule"><span>📈</span><div><b>주간 거리 ±10% 이내</b><small>계획보다 많이 뛰었다고 다음 주를 더 늘리지 않기. 못 뛴 주는 다음 주 '유지'.</small></div></div><div class="rule"><span>💓</span><div><b>이지는 심박으로</b><small>수요일 MAB·토요일 롱런 MP 구간 외에는 심박 145 이하. 오르막에선 걸어도 OK.</small></div></div><div class="rule"><span>🦵</span><div><b>통증 3/10 규칙</b><small>같은 부위 통증 3/10 이상이 이틀 → 그 주 강훈련 취소. 절뚝이면 즉시 중단.</small></div></div><div class="rule"><span>🩺</span><div><b>컨디션 신호 따르기</b><small>안정심박 +7 또는 피로도 30↑(🔴) → 그날은 회복 조깅·휴식으로 교체.</small></div></div><div class="rule"><span>🛣</span><div><b>최장 32km · 3시간 상한</b><small>35km 대신 24km+ 6회 누적 + 목요일 중장거리 — 30km 벽은 거리 한 번보다 누적으로 넘어요.</small></div></div><div class="rule"><span>🏋️</span><div><b>보강 주 2회 15분</b><small>카프레이즈·힙브릿지·싱글레그 데드리프트·플랭크 — 종아리·허벅지·엉덩이 부상 예방.</small></div></div><div class="rule"><span>🍺</span><div><b>LSD 48시간 전 금주</b><small>1주차 롱런 심박 +5–10의 원인. 수분·탄수·수면 7시간.</small></div></div></div></div>
 
-<div class="card"><h2>📅 대회 일정 · D-day</h2><div class="rc done"><div class="rcd">완료<small>11/08</small></div><div class="rcm"><b>자유민주 마라톤</b><span>10K · 오늘 출발!</span></div></div><div class="rc done"><div class="rcd">완료<small>11/15</small></div><div class="rcm"><b>MBN 하프마라톤</b><span>하프 21.1km · 🏁 생애 첫 하프 도전!</span></div></div><div class="rc done"><div class="rcd">완료<small>11/21</small></div><div class="rcm"><b>서울신문 고프리</b><span>10K · 스피드 점검</span></div></div><div class="rc done"><div class="rcd">완료<small>11/28</small></div><div class="rcm"><b>카카오페이 롱런</b><span>10K · 11월 마무리</span></div></div><div class="rc mid"><div class="rcd">D-7<small>12/12</small></div><div class="rcm"><b>연합뉴스 트레일런</b><span>트레일 15K · ⛰ 산악 지구력</span></div></div><div class="rc mid"><div class="rcd">D-43<small>2027.01/17</small></div><div class="rcm"><b>홍콩 마라톤</b><span>하프 21.1km · 🇭🇰 점검① 하프 1:40 언더</span></div></div><div class="rc mid"><div class="rcd">D-56<small>2027.01/30</small></div><div class="rcm"><b>화성 궁평항 마라톤</b><span>32km · 🛣 점검② 거리주 32km</span></div></div><div class="rc goal"><div class="rcd">D-85<small>2027.02/28</small></div><div class="rcm"><b>대구마라톤</b><span>풀 42.195km · 🏁 최종 목표 서브 3:30</span></div></div></div>
+<div class="card"><h2>📅 대회 일정 · D-day</h2><div class="rc done"><div class="rcd">완료<small>11/08</small></div><div class="rcm"><b>자유민주 마라톤</b><span>10K · 오늘 출발!</span></div></div><div class="rc done"><div class="rcd">완료<small>11/15</small></div><div class="rcm"><b>MBN 하프마라톤</b><span>하프 21.1km · 🏁 생애 첫 하프 도전!</span></div></div><div class="rc done"><div class="rcd">완료<small>11/21</small></div><div class="rcm"><b>서울신문 고프리</b><span>10K · 스피드 점검</span></div></div><div class="rc done"><div class="rcd">완료<small>11/28</small></div><div class="rcm"><b>카카오페이 롱런</b><span>10K · 11월 마무리</span></div></div><div class="rc mid"><div class="rcd">D-7<small>12/12</small></div><div class="rcm"><b>연합뉴스 트레일런</b><span>트레일 15K · ⛰ 산악 지구력</span></div></div><div class="rc mid"><div class="rcd">D-43<small>2027.01/17</small></div><div class="rcm"><b>홍콩 마라톤</b><span>하프 21.1km · 🇭🇰 점검① 하프 1:40 언더</span></div></div><div class="rc mid"><div class="rcd">D-56<small>2027.01/30</small></div><div class="rcm"><b>화성 궁평항 마라톤</b><span>32km · 🛣 점검② 거리주 32km</span></div></div><div class="rc goal"><div class="rcd">D-85<small>2027.02/28</small></div><div class="rcm"><b>대구마라톤</b><span>풀 42.195km · 🏁 최종 목표 서브 3:30</span></div></div><div class="rc mid"><div class="rcd">D-106<small>2027.03/21</small></div><div class="rcm"><b>10K 기록전 (대회 미정)</b><span>10K · ⚡ PB 도전 43분대 · 3/14–21 중</span></div></div><div class="rc goal"><div class="rcd">D-120<small>2027.04/04</small></div><div class="rcm"><b>군산 새만금 마라톤</b><span>풀 42.195km · 🔁 대구 결과에 따라 3:30 재도전 / 펀런</span></div></div></div>
+
+<div class="card"><h2>🔁 플랜 B · 대구 이후 → 군산 4/4 <span class="h2s">5주</span></h2>
+<div class="pb3"><div class="ok"><b>✅ 재도전</b><small>3:30–3:40 · 부상 없음</small></div><div class="mid"><b>⚠️ 목표 조정</b><small>30km 이후 붕괴(3:45↑) → 군산 3:35</small></div><div class="no"><b>❌ 휴식</b><small>통증 1주 이상 → 가을 대회로</small></div></div>
+<div class="pws"><div class="pw"><span class="pwd">03/01–03/07</span><div><b>완전 회복 <em>15–20km</em></b><small>월–수 휴식·걷기 → 목·토 회복 조깅 5km씩. 근육통 사라질 때까지 속도 X</small></div></div><div class="pw"><span class="pwd">03/08–03/14</span><div><b>재개 <em>30–35km</em></b><small>수 포인트는 가볍게(70%), 토 LSD 14km. 다리 상태 체크</small></div></div><div class="pw"><span class="pwd">03/15–03/21</span><div><b>⚡ 10K 기록전 <em>40km</em></b><small>수 1km × 4 @4'15" · 주말 10K PB 도전 (목표 43분대) — 군산 2주 전 스피드 점검</small></div></div><div class="pw"><span class="pwd">03/22–03/28</span><div><b>마지막 빌드 <em>45–48km</em></b><small>토 LSD 24km 중 12km MP — 군산 페이스 확정</small></div></div><div class="pw"><span class="pwd">03/29–04/04</span><div><b>테이퍼 · 🔁 군산 <em>20km + 풀</em></b><small>수 MP 5km · 금 휴식·카보로딩 · 일 군산 풀</small></div></div></div>
+<p class="wnote">대구에서 3:30 달성하면 군산은 펀런 또는 3:25 도전. 하프는 회복·테이퍼와 겹쳐 비추천 — 기록전은 10K로.</p></div>
 
 <div class="row3">
 <div class="stat"><span>올해 누적</span><b>822<small> km</small></b></div>
@@ -251,5 +266,5 @@ h2{font-size:16px;font-weight:800;margin:0 0 14px}
 
 <div class="coach"><h2>💡 오늘의 코칭</h2><ul><li>VO₂max가 04/04부터 9 올랐어요. 꾸준함이 만든 성장입니다. 💪</li></ul></div>
 
-<div class="foot">COROS 데이터 기반 · 매일 자동 갱신 · 갱신 2026-12-05 22:32 KST</div>
+<div class="foot">COROS 데이터 기반 · 매일 자동 갱신 · 갱신 2026-12-05 22:34 KST</div>
 </div></body></html>
