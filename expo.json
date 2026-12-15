@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-10T16:30:00+09:00",
+  "updated_at": "2026-12-15T10:00:00+09:00",
   "items": [
     {
       "name": "서울바앤스피릿쇼",
       "category": "위스키",
-      "date_start": null,
-      "date_end": null,
+      "date_start": "2027-11-12",
+      "date_end": "2027-11-14",
       "venue": "코엑스",
       "city": "서울",
       "url": "https://www.barshow.co.kr",
       "ticket_url": null,
       "price_info": "당일권 2.6만원대",
-      "desc": "위스키·스피릿 전문 전시 · 2026년은 7/24~26 코엑스 D홀 개최 종료(2027 미발표)"
+      "desc": "제7회 · 국내 최대 바·스피릿 전시 (금·토 11~19시, 일 11~18시)"
     },
     {
       "name": "대한민국 우리술 대축제",
