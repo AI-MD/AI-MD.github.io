@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:00:00+09:00",
+  "updated_at": "2026-12-22T10:00:00+09:00",
   "items": [
     {
       "name": "서울바앤스피릿쇼",
@@ -192,6 +192,18 @@
       "ticket_url": null,
       "price_info": null,
       "desc": "국내 최장수 주류·와인 대표 전시회(35년+)"
+    },
+    {
+      "name": "서울국제주류&와인박람회 마곡 2027",
+      "category": "종합주류",
+      "date_start": "2027-09-03",
+      "date_end": "2027-09-05",
+      "venue": "코엑스 마곡",
+      "city": "서울",
+      "url": "https://magok.siwse.com/",
+      "ticket_url": null,
+      "price_info": null,
+      "desc": "코엑스 마곡에서 열리는 주류·와인 박람회 (사전예약은 공식 사이트)"
     },
     {
       "name": "수원주류박람회 경기주류관광페스타",
